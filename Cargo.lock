@@ -2130,7 +2130,9 @@ dependencies = [
 
 [[package]]
 name = "inferadb-ledger-proto"
-version = "0.1.0"
+version = "0.1.0-dev.20260420"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6b8f916b465d82353f3a58ff229472840df98d354a1c04a7235f236629d00c2e"
 dependencies = [
  "chrono",
  "inferadb-ledger-types",
@@ -2147,7 +2149,9 @@ dependencies = [
 
 [[package]]
 name = "inferadb-ledger-raft"
-version = "0.1.0"
+version = "0.1.0-dev.20260420"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "21179a6373e360c5d4ead6fa2d4cf7d0bf422ea69d57dc0a74e0fc982e63c154"
 dependencies = [
  "aes-gcm",
  "arc-swap",
@@ -2195,7 +2199,9 @@ dependencies = [
 
 [[package]]
 name = "inferadb-ledger-sdk"
-version = "0.1.0"
+version = "0.1.0-dev.20260420"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "08cc9c76836be3642042ab9666db3c6e31ce403d312b8e4eb5cc2cd919fc4841"
 dependencies = [
  "base64 0.22.1",
  "bon",
@@ -2228,7 +2234,9 @@ dependencies = [
 
 [[package]]
 name = "inferadb-ledger-state"
-version = "0.1.0"
+version = "0.1.0-dev.20260420"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d6332da91a71ea80c1321938615bc9f1fe2b949e7b9c95966324b417fed15a5d"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2255,7 +2263,9 @@ dependencies = [
 
 [[package]]
 name = "inferadb-ledger-store"
-version = "0.1.0"
+version = "0.1.0-dev.20260420"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e5ed6198fd8cbb8c201e8b433196251fb6e6ece4f7f5495926f3d216160c9dc8"
 dependencies = [
  "aes-gcm",
  "aes-kw",
@@ -2277,7 +2287,9 @@ dependencies = [
 
 [[package]]
 name = "inferadb-ledger-types"
-version = "0.1.0"
+version = "0.1.0-dev.20260420"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "358ba5060b143889b9a0305aa989f87f6a929dfcbee22fd6db4c5dc88036f209"
 dependencies = [
  "base64 0.22.1",
  "bon",
@@ -3731,9 +3743,9 @@ dependencies = [
 
 [[package]]
 name = "rustls-webpki"
-version = "0.103.10"
+version = "0.103.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "df33b2b81ac578cabaf06b89b0631153a3f416b0a886e8a7a1707fb51abbd1ef"
+checksum = "61c429a8649f110dddef65e2a5ad240f747e85f7758a6bccc7e5777bd33f756e"
 dependencies = [
  "aws-lc-rs",
  "ring",
